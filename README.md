@@ -4,6 +4,8 @@
 
 Research Radar is a bilingual research funding workspace for exploring public project records from UKRI Gateway to Research, EU CORDIS and ARIA. You can compare projects and export evidence for analysis in ChatGPT.
 
+© 2026 Xue Yong @ University of Liverpool · [xue.yong@liverpool.ac.uk](mailto:xue.yong@liverpool.ac.uk)
+
 ## Run locally
 
 After cloning the repository, use Node.js 22.13 or later and run these commands from the project directory.

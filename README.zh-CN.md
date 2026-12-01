@@ -4,6 +4,8 @@
 
 双语研究资助工作台。检索英国 UKRI Gateway to Research、欧盟 CORDIS 和英国 ARIA 的公开项目记录，查看原始来源，并将证据复制到 ChatGPT 分析。
 
+© 2026 Xue Yong @ University of Liverpool · [xue.yong@liverpool.ac.uk](mailto:xue.yong@liverpool.ac.uk)
+
 ## 本地运行
 
 从 GitHub 克隆后，使用 Node.js 22.13 或更新版本。在项目目录运行以下命令。

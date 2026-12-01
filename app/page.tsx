@@ -339,7 +339,7 @@ export default function Home() {
         <span>RESEARCH RADAR <span className="footer-dot">·</span> UKRI + EUROPE + ARIA</span>
         <p className="footer-copyright">
           © 2026 Xue Yong @ University of Liverpool<br/>
-          <a href="mailto:xue.yong@Liverpool.ac.uk">xue.yong@Liverpool.ac.uk</a>
+          <a href="mailto:xue.yong@liverpool.ac.uk">xue.yong@liverpool.ac.uk</a>
         </p>
       </div>
       <span>{t("先读证据，再提问题。")}<button onClick={()=>setHelp(true)}>{t("查看数据口径 ")}<ArrowUpRight size={12}/></button></span>
