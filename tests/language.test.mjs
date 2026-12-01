@@ -13,8 +13,8 @@ buildSync({stdin:{contents:page+"\nexport {HelpDialog,ProjectRow,Chart,ProjectDi
 const {default:Home,HelpDialog,ProjectRow,Chart,ProjectDialog,LanguageProvider,translate,preferredLocale}=await import(pathToFileURL(output).href);
 const render=(component,locale)=>renderToStaticMarkup(React.createElement(LanguageProvider,{initialLocale:locale},component));
 const visible=html=>html.replace(/<[^>]*>/g,' ').replace(/中文/g,'').replace(/\s+/g,' ');
-test('English home translates navigation, topic buttons and accessible filters without changing source values',()=>{
-  const html=render(React.createElement(Home),'en'),text=visible(html);
+test('home defaults to English and translates navigation, topic buttons and accessible filters',()=>{
+  const html=render(React.createElement(Home)),text=visible(html);
   for(const label of ['Discover projects','Research trends','UKRI projects','EU projects','UK ARIA','Artificial intelligence','Search projects','Project type','Search by person name','Search by university / organisation'])assert.ok(html.includes(label),label);
   assert.doesNotMatch(text,/[\u3400-\u9fff]/);
   assert.ok(html.includes('value="Research Grant"'));assert.ok(html.includes('value="Active"'));
@@ -80,7 +80,12 @@ test('ARIA rows retain the official programme and researcher and omit missing da
   assert.match(render(row, 'zh'), /机会种子项目 · Official ARIA programme/);
 });
 test('saved preferences, language links and dynamic error messages remain usable',()=>{
-  assert.equal(preferredLocale('','en'),'en');assert.equal(preferredLocale('?lang=zh','en'),'zh');assert.equal(preferredLocale('?lang=invalid','en'),'en');assert.equal(preferredLocale('',null),'zh');
+  assert.equal(preferredLocale('',null),'en');
+  assert.equal(preferredLocale('','zh'),'zh');
+  assert.equal(preferredLocale('?lang=zh','en'),'zh');
+  assert.equal(preferredLocale('?lang=en','zh'),'en');
+  assert.equal(preferredLocale('?lang=invalid','zh'),'zh');
+  assert.equal(preferredLocale('?lang=invalid',null),'en');
   assert.equal(translate('en','UKRI 返回 502，请稍后重试。'),'UKRI returned 502. Please try again later.');
   assert.equal(translate('en','当前页 {count} 个项目，分为 {groups} 组。可检索同一{entity}其他页面和年份的记录；缺少对应编号的记录单独保留。',{count:20,groups:5,entity:'coordinator'}).includes('20 projects in 5 groups'),true);
 });

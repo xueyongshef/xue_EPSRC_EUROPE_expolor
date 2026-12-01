@@ -3,10 +3,15 @@ import { ENGLISH } from './translations';
 export type Locale = 'zh' | 'en';
 export type Translator = (message:string, values?:Record<string,string|number>) => string;
 export const LANGUAGE_KEY = 'research-radar-language-v1';
+export const DEFAULT_LOCALE: Locale = 'en';
+export const SITE_TITLES: Record<Locale, string> = {
+  en: 'Research Radar · UKRI + EU + ARIA',
+  zh: 'Research Radar · UKRI + 欧盟 + ARIA',
+};
 export const isLocale = (value:unknown):value is Locale => value==='zh'||value==='en';
 export function preferredLocale(search:string, saved:string|null):Locale {
   const requested=new URLSearchParams(search).get('lang');
-  return isLocale(requested)?requested:isLocale(saved)?saved:'zh';
+  return isLocale(requested)?requested:isLocale(saved)?saved:DEFAULT_LOCALE;
 }
 export function translate(locale:Locale, message:string, values:Record<string,string|number>={}):string {
   let text=message;

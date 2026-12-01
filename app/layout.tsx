@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { LanguageProvider } from '../components/language-provider';
+import { DEFAULT_LOCALE, SITE_TITLES } from '../lib/i18n';
 
 export const metadata: Metadata = {
-  title: "Research Radar · UKRI + 欧盟 + ARIA",
-  description: "检索英国 UKRI、欧盟 CORDIS 和 ARIA 的公开资助项目，查看项目资料与可用的年度趋势。",
+  title: SITE_TITLES[DEFAULT_LOCALE],
+  description: "Explore publicly funded research from UKRI, EU CORDIS and ARIA, with project evidence and available annual trends.",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",
@@ -17,7 +18,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="zh-CN">
+    <html lang={DEFAULT_LOCALE}>
       <body className="antialiased"><LanguageProvider>{children}</LanguageProvider></body>
     </html>
   );
