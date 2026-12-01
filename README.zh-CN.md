@@ -2,6 +2,10 @@
 
 [English](README.md) · 简体中文
 
+[打开在线英文版](https://research-radar-ukri-eu-aria.sappyeel66.chatgpt.site/?lang=en) · [打开在线中文版](https://research-radar-ukri-eu-aria.sappyeel66.chatgpt.site/?lang=zh)
+
+当前仅站点所有者的 ChatGPT 账号可访问在线版。
+
 双语研究资助工作台。检索英国 UKRI Gateway to Research、欧盟 CORDIS 和英国 ARIA 的公开项目记录，查看原始来源，并将证据复制到 ChatGPT 分析。
 
 © 2026 Xue Yong @ University of Liverpool · [xue.yong@liverpool.ac.uk](mailto:xue.yong@liverpool.ac.uk)

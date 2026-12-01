@@ -2,6 +2,10 @@
 
 [简体中文](README.zh-CN.md)
 
+[Open the online site in English](https://research-radar-ukri-eu-aria.sappyeel66.chatgpt.site/?lang=en) · [打开中文网站](https://research-radar-ukri-eu-aria.sappyeel66.chatgpt.site/?lang=zh)
+
+The online site is currently available to the site owner's ChatGPT account.
+
 Research Radar is a bilingual research funding workspace for exploring public project records from UKRI Gateway to Research, EU CORDIS and ARIA. You can compare projects and export evidence for analysis in ChatGPT.
 
 © 2026 Xue Yong @ University of Liverpool · [xue.yong@liverpool.ac.uk](mailto:xue.yong@liverpool.ac.uk)
