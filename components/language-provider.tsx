@@ -13,7 +13,7 @@ export function LanguageProvider({children,initialLocale='zh'}:{children:ReactNo
   useEffect(()=>{
     if(!ready)return;
     document.documentElement.lang=locale==='en'?'en':'zh-CN';
-    document.title=locale==='en'?'Research Radar · EPSRC + EU':'Research Radar · EPSRC + 欧盟研究资助雷达';
+    document.title=locale==='en'?'Research Radar · UKRI + EU + ARIA':'Research Radar · UKRI + 欧盟 + ARIA';
     try{localStorage.setItem(LANGUAGE_KEY,locale)}catch{}
     const url=new URL(window.location.href);url.searchParams.set('lang',locale);window.history.replaceState(window.history.state,'',url);
   },[locale,ready]);
