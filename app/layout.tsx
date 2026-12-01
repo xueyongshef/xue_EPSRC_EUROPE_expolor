@@ -5,7 +5,7 @@ import { DEFAULT_LOCALE, SITE_TITLES } from '../lib/i18n';
 
 export const metadata: Metadata = {
   title: SITE_TITLES[DEFAULT_LOCALE],
-  description: "Explore publicly funded research from UKRI, EU CORDIS and ARIA, with project evidence and available annual trends.",
+  description: "Explore research awards from UKRI, EU CORDIS, ARIA and other UK funders, with linked evidence and annual trends where available.",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",

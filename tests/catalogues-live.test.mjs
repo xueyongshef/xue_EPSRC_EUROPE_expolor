@@ -147,3 +147,44 @@ test('live Innovate UK category filters, project details and brief exports prese
   assert.equal(brief.evidence.projects[0].award.funder, 'INNOVATE UK');
   assert.equal((await fetch(base + '/api/search?source=ukri&funder=HEG')).status, 400);
 });
+
+test('all six public award directories serve source records, programme filters and project details', async () => {
+  for (const source of ['wellcome', 'leverhulme', 'raeng', 'royal-society', 'desnz', 'nihr']) {
+    const result = await get('/api/search?' + new URLSearchParams({ source, sort: 'value' }));
+    assert.ok(result.total > 0, source);
+    assert.equal(result.statisticsBasis, 'unavailable');
+    assert.deepEqual(result.series, []);
+    assert.match(result.refresh, /^\d{4}-\d{2}-\d{2}$/);
+    assert.ok(result.coverage.en && result.coverage.zh);
+    const item = result.awards.find(award => award.programme);
+    assert.ok(item, source + ' supplies programme names');
+    assert.ok(result.programmes.includes(item.programme));
+    const detail = await get('/api/project/' + item.id);
+    assert.deepEqual(detail.award, item);
+    assert.equal(detail.award.fundingSource, source);
+    assert.equal(detail.award.currency, 'GBP');
+    assert.match(detail.award.url, /^https:\/\//);
+    const filtered = await get('/api/search?' + new URLSearchParams({ source, programme: item.programme }));
+    assert.ok(filtered.total > 0 && filtered.total <= result.total);
+    assert.ok(filtered.awards.every(award => award.programme === item.programme));
+  }
+});
+
+test('mixed directory evidence retains coverage, official links and record-level dates', async () => {
+  const params = new URLSearchParams({ source: 'wellcome', q: 'Melting Metropolis' });
+  const result = await get('/api/search?' + params);
+  const wellcome = result.awards.find(award => /Melting Metropolis/i.test(award.title));
+  assert.ok(wellcome);
+  assert.match(wellcome.organisation, /Liverpool/i);
+  assert.match(wellcome.awardDate, /^2022/);
+  const nihr = (await get('/api/search?source=nihr')).awards[0];
+  const brief = await get('/api/brief', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ ids: [wellcome.id, nihr.id], filters: String(params), locale: 'en' }),
+  });
+  assert.equal(brief.evidence.portfolio.statisticsBasis, 'unavailable');
+  assert.deepEqual(brief.evidence.portfolio.annualCounts, []);
+  assert.equal(brief.evidence.query.from, undefined);
+  assert.match(brief.evidence.portfolio.note, /Wellcome/);
+  assert.deepEqual(brief.evidence.projects.map(project => project.award.fundingSource), ['wellcome', 'nihr']);
+});

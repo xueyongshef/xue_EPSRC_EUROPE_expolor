@@ -9,13 +9,13 @@ import {renderToStaticMarkup} from 'react-dom/server';
 const root=path.resolve(import.meta.dirname,'..'),output=path.join(root,'.sites-runtime/language-tests.mjs');
 mkdirSync(path.dirname(output),{recursive:true});
 const page=readFileSync(path.join(root,'app/page.tsx'),'utf8');
-buildSync({stdin:{contents:page+"\nexport {HelpDialog,ProjectRow,Chart,ProjectDialog};\nexport {LanguageProvider} from '../components/language-provider';\nexport {translate,preferredLocale} from '../lib/i18n';\n",resolveDir:path.join(root,'app'),sourcefile:'language-test-entry.tsx',loader:'tsx'},jsx:'automatic',bundle:true,platform:'node',format:'esm',packages:'external',outfile:output,logLevel:'silent'});
-const {default:Home,HelpDialog,ProjectRow,Chart,ProjectDialog,LanguageProvider,translate,preferredLocale}=await import(pathToFileURL(output).href);
+buildSync({stdin:{contents:page+"\nexport {HelpDialog,ProjectRow,Chart,ProjectDialog,DirectoryPicker};\nexport {LanguageProvider} from '../components/language-provider';\nexport {translate,preferredLocale} from '../lib/i18n';\n",resolveDir:path.join(root,'app'),sourcefile:'language-test-entry.tsx',loader:'tsx'},jsx:'automatic',bundle:true,platform:'node',format:'esm',packages:'external',outfile:output,logLevel:'silent'});
+const {default:Home,HelpDialog,ProjectRow,Chart,ProjectDialog,DirectoryPicker,LanguageProvider,translate,preferredLocale}=await import(pathToFileURL(output).href);
 const render=(component,locale)=>renderToStaticMarkup(React.createElement(LanguageProvider,{initialLocale:locale},component));
 const visible=html=>html.replace(/<[^>]*>/g,' ').replace(/中文/g,'').replace(/\s+/g,' ');
 test('home defaults to English and translates navigation, topic buttons and accessible filters',()=>{
   const html=render(React.createElement(Home)),text=visible(html);
-  for(const label of ['Discover projects','Research trends','UKRI projects','EU projects','UK ARIA','Artificial intelligence','Search projects','Project type','Search by person name','Search by university / organisation'])assert.ok(html.includes(label),label);
+  for(const label of ['Discover projects','Research trends','UKRI projects','EU projects','UK ARIA','Other UK funders','Artificial intelligence','Search projects','Project type','Search by person name','Search by university / organisation'])assert.ok(html.includes(label),label);
   assert.doesNotMatch(text,/[\u3400-\u9fff]/);
   assert.ok(html.includes('value="Research Grant"'));assert.ok(html.includes('value="Active"'));
   assert.match(html,/aria-label="Switch to English" aria-pressed="true"/);
@@ -78,6 +78,38 @@ test('ARIA rows retain the official programme and researcher and omit missing da
   assert.match(english, /£50,000/);
   assert.doesNotMatch(english, /EPSRC|\? — \?|[\u3400-\u9fff]/);
   assert.match(render(row, 'zh'), /机会种子项目 · Official ARIA programme/);
+});
+test('the other UK funders selector shows each source and translates the selected catalogue coverage', () => {
+  const data = {
+    source: 'https://wellcome.org/research-funding/funding-portfolio',
+    refresh: '2026-09-09',
+    coverage: {en: 'Published Wellcome grants.', zh: 'Wellcome 已公开的资助项目。'},
+  };
+  const element = React.createElement(DirectoryPicker, {source: 'wellcome', data, onSelect: () => {}});
+  const english = render(element, 'en');
+  for (const source of ['wellcome', 'leverhulme', 'raeng', 'royal-society', 'desnz', 'nihr']) {
+    assert.match(english, new RegExp('value="'+source+'"'));
+  }
+  assert.match(english, /for="uk-directory">UK funder/);
+  assert.match(english, /Published Wellcome grants/);
+  assert.match(english, /Catalogue date 2026-09-09/);
+  assert.match(english, /Wellcome · CC BY 4\.0/);
+  assert.match(render(element, 'zh'), /Wellcome 已公开的资助项目/);
+});
+test('external award rows show the official funder and distinguish award dates from project dates', () => {
+  const award = {
+    id: 'wellcome-award-123', fundingSource: 'wellcome', title: 'Official project title', reference: '123',
+    programme: 'Discovery Awards', category: '', status: '', organisation: 'Official University',
+    investigator: 'Official Researcher', investigatorId: 'external-person', start: '', end: '',
+    awardDate: '2025-04-01', amount: 50000, currency: 'GBP',
+  };
+  const element = React.createElement(ProjectRow, {award, selected: [], onOpen: () => {}, onSelect: () => {}, onResearcher: () => {}});
+  const english = render(element, 'en');
+  assert.match(english, /Wellcome · 123/);
+  assert.match(english, /Discovery Awards/);
+  assert.match(english, /Awarded 2025-04-01/);
+  assert.doesNotMatch(english, /UKRI projects associated with|\? — \?|EPSRC/);
+  assert.match(render(element,'zh'), /获资助日期 2025-04-01/);
 });
 test('saved preferences, language links and dynamic error messages remain usable',()=>{
   assert.equal(preferredLocale('',null),'en');

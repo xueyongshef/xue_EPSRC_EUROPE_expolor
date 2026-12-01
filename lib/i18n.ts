@@ -5,8 +5,8 @@ export type Translator = (message:string, values?:Record<string,string|number>) 
 export const LANGUAGE_KEY = 'research-radar-language-v1';
 export const DEFAULT_LOCALE: Locale = 'en';
 export const SITE_TITLES: Record<Locale, string> = {
-  en: 'Research Radar · UKRI + EU + ARIA',
-  zh: 'Research Radar · UKRI + 欧盟 + ARIA',
+  en: 'Research Radar · UK and EU research funding',
+  zh: 'Research Radar · 英国与欧盟科研资助',
 };
 export const isLocale = (value:unknown):value is Locale => value==='zh'||value==='en';
 export function preferredLocale(search:string, saved:string|null):Locale {

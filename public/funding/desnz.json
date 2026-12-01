@@ -1,0 +1,365 @@
+{
+  "asOf": "2026-12-01",
+  "records": [
+    {
+      "id": "hys2-stream-1-phase-1-h2upgrade-distributed-and-flexible-h-production-with-waste-streams",
+      "title": "H2Upgrade – Distributed and flexible H₂ production with waste streams",
+      "organisation": "University of Cambridge",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 245302,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#h2upgrade--distributed-and-flexible-h-production-with-waste-streams"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-microwave-energy-system-for-distributed-hydrogen-production-f-41a1e79f88e",
+      "title": "Microwave energy system for distributed hydrogen production from natural gas with very low CO₂ emissions",
+      "organisation": "Suiso Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 297080,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#microwave-energy-system-for-distributed-hydrogen-production-from-natural-gas-with-very-low-co-emissions"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-recycle-rethinking-low-carbon-hydrogen-production-by-chemical-86b658d5f8c",
+      "title": "RECYCLE: Rethinking low carbon hydrogen production by chemical looping reforming",
+      "organisation": "the University of Manchester",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 288668,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#recycle-rethinking-low-carbon-hydrogen-production-by-chemical-looping-reforming"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-smallscale-hydrogen-production-utilising-a-waste-companys-srf-d15144201da",
+      "title": "Smallscale hydrogen production utilising a waste company’s SRF feedstock to power its own commercial fleet",
+      "organisation": "Compact Syngas Solutions Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 299886,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#smallscale-hydrogen-production-utilising-a-waste-companys-srf-feedstock-to-power-its-own-commercial-fleet"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-production-of-low-carbon-hydrogen-from-high-carbon-heavy-fuel-fc4706ea6b3",
+      "title": "Production of low carbon hydrogen from high carbon heavy fuel oil via gasification with carbon capture and storage",
+      "organisation": "Essar Oil UK Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 269567,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#production-of-low-carbon-hydrogen-from-high-carbon-heavy-fuel-oil-via-gasification-with-carbon-capture-and-storage"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-nuclear-hydrogen-co-generation-feasibility-study",
+      "title": "Nuclear hydrogen co-generation feasibility study",
+      "organisation": "Frazer-Nash Consultancy Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 237233,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#nuclear-hydrogen-co-generation-feasibility-study"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-aspire-ammonia-synthesis-plant-from-intermittent-renewable-energy",
+      "title": "ASPIRE (Ammonia synthesis plant from intermittent renewable energy)",
+      "organisation": "Science and Technology Facilities Council (part of UKRI Research and Innovation)",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 284373,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#aspire-ammonia-synthesis-plant-from-intermittent-renewable-energy"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-tetronics-hydrogen-plasmolysis",
+      "title": "Tetronics hydrogen plasmolysis",
+      "organisation": "Tetronics Technologies Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 298711,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#tetronics-hydrogen-plasmolysis"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-greenh3",
+      "title": "GreeNH3",
+      "organisation": "Supercritical Solutions Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 146843,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#greenh3"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-low-cost-production-of-green-hydrogen-gas-using-enhanced-reci-ce2bd5346cb",
+      "title": "Low cost production of green hydrogen gas using enhanced recirculating gas reactor technology",
+      "organisation": "CATAGEN Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 285372,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#low-cost-production-of-green-hydrogen-gas-using-enhanced-recirculating-gas-reactor-technology"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-printed-circuit-board-electrolyser",
+      "title": "Printed circuit board electrolyser",
+      "organisation": "Bramble Energy Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 299843,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#printed-circuit-board-electrolyser"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-safe-and-distributed-underground-storage-of-green-hydrogen-in-afe4c448365",
+      "title": "Safe and distributed underground storage of green hydrogen in conjunction with storage of power and interseasonal heat",
+      "organisation": "Gravitricity Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 299895,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#safe-and-distributed-underground-storage-of-green-hydrogen-in-conjunction-with-storage-of-power-and-interseasonal-heat"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-optimised-hydrogen-liquefaction",
+      "title": "Optimised hydrogen liquefaction",
+      "organisation": "Gasconsult Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 242400,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#optimised-hydrogen-liquefaction"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-low-cost-production-of-liquid-hydrogen-fuel-carrier-using-enh-5f15e974af3",
+      "title": "Low cost production of liquid hydrogen fuel carrier using enhanced recirculating gas reactor technology",
+      "organisation": "CATAGEN Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 288444,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#low-cost-production-of-liquid-hydrogen-fuel-carrier-using-enhanced-recirculating-gas-reactor-technology"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-monolithic-mofs-for-enhanced-cryo-adsorbed-hydrogen-storage",
+      "title": "Monolithic MOFs for enhanced cryo-adsorbed hydrogen storage",
+      "organisation": "Immaterial Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 276615,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#monolithic-mofs-for-enhanced-cryo-adsorbed-hydrogen-storage"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-bulk-scale-storage-and-transportation-of-hydrogen-using-lohc",
+      "title": "Bulk scale storage and transportation of hydrogen using LOHC",
+      "organisation": "Environmental Resources Management Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 210083,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#bulk-scale-storage-and-transportation-of-hydrogen-using-lohc"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-high-store",
+      "title": "High-Store",
+      "organisation": "TWI Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 299500,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#high-store"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-hytn-hydrogen-from-thermochemical-and-nuclear",
+      "title": "HyTN - Hydrogen from thermochemical and nuclear",
+      "organisation": "National Nuclear Laboratory",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 242619,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#hytn---hydrogen-from-thermochemical-and-nuclear"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-hyproducer-cascade-tank-system-for-hydrogen-storage-and-deliv-628e6b5c2eb",
+      "title": "HyProducer: Cascade tank system for hydrogen storage and delivery from LOHC",
+      "organisation": "Environmental Resources Management Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 167821,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#hyproducer-cascade-tank-system-for-hydrogen-storage-and-delivery-from-lohc"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-dragonfly-valve-zero-emission-flow-control-for-the-hydrogen-supply-chain",
+      "title": "Dragonfly valve: zero-emission flow control for the hydrogen supply chain",
+      "organisation": "Actuation Lab Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 218219,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#dragonfly-valve-zero-emission-flow-control-for-the-hydrogen-supply-chain"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-mw-green-hydrogen-hub-design",
+      "title": "100MW Green hydrogen hub design",
+      "organisation": "Emerald Green Power Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 253677,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#mw-green-hydrogen-hub-design"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-hy4transport",
+      "title": "Hy4Transport",
+      "organisation": "Cadent Gas Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 296174,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#hy4transport"
+    },
+    {
+      "id": "hys2-stream-1-phase-1-system-design-and-integration-for-the-offshore-production-of-f384483d302",
+      "title": "System design and integration for the offshore production of green hydrogen (H₂) using floating wind farms (FWFs)",
+      "organisation": "BPP Technical Services Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 1",
+      "amount": 299975,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-1-summaries-of-successful-projects#system-design-and-integration-for-the-offshore-production-of-green-hydrogen-h-using-floating-wind-farms-fwfs"
+    },
+    {
+      "id": "hys2-stream-1-phase-2-recycle-rethinking-low-carbon-hydrogen-production-by-chemical-19610c965ab",
+      "title": "RECYCLE: REthinking low Carbon hYdrogen production by Chemical Looping rEforming",
+      "organisation": "University of Manchester",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 2",
+      "amount": 5110204.52,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-2-summaries-of-successful-projects#recycle-rethinking-low-carbon-hydrogen-production-by-chemical-looping-reforming"
+    },
+    {
+      "id": "hys2-stream-1-phase-2-aspire-ammonia-synthesis-plant-from-intermittent-renewable-energy",
+      "title": "ASPIRE (Ammonia Synthesis Plant from Intermittent Renewable Energy)",
+      "organisation": "Science and Technology Facilities Council",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 2",
+      "amount": 4283445.42,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-2-summaries-of-successful-projects#aspire-ammonia-synthesis-plant-from-intermittent-renewable-energy"
+    },
+    {
+      "id": "hys2-stream-1-phase-2-tetronics-hydrogen-plasmolysis-demonstrator",
+      "title": "Tetronics Hydrogen Plasmolysis Demonstrator",
+      "organisation": "Tetronics",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 2",
+      "amount": 3664744.92,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-2-summaries-of-successful-projects#tetronics-hydrogen-plasmolysis-demonstrator"
+    },
+    {
+      "id": "hys2-stream-1-phase-2-monolithic-mofs-for-enhanced-cryo-adsorbed-hydrogen-storage",
+      "title": "Monolithic MOFs for enhanced cryo-adsorbed hydrogen storage",
+      "organisation": "Immaterial",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 2",
+      "amount": 3358428.52,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-2-summaries-of-successful-projects#monolithic-mofs-for-enhanced-cryo-adsorbed-hydrogen-storage"
+    },
+    {
+      "id": "hys2-stream-1-phase-2-dragonfly-valve-zero-emission-flow-control-for-the-hydrogen-supply-chain",
+      "title": "Dragonfly Valve: Zero-Emission Flow Control for the Hydrogen Supply Chain",
+      "organisation": "Actuation Lab",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 1, Phase 2",
+      "amount": 2992596.93,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-1-phase-2-summaries-of-successful-projects#dragonfly-valve-zero-emission-flow-control-for-the-hydrogen-supply-chain"
+    },
+    {
+      "id": "hys2-stream-2-gigatest",
+      "title": "Gigatest",
+      "organisation": "ITM Power (Trading) Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 2",
+      "amount": 7709749,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-2-summaries-of-successful-projects#gigatest"
+    },
+    {
+      "id": "hys2-stream-2-hydrogen-turbine-1-ht1",
+      "title": "Hydrogen Turbine 1 (HT1)",
+      "organisation": "Vattenfall Wind Power Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 2",
+      "amount": 9292246,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-2-summaries-of-successful-projects#hydrogen-turbine-1-ht1"
+    },
+    {
+      "id": "hys2-stream-2-erm-dolphyn-commercial-scale-demonstration",
+      "title": "ERM Dolphyn - Commercial Scale Demonstration",
+      "organisation": "Environmental Resources Management Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 2",
+      "amount": 8624629,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-2-summaries-of-successful-projects#erm-dolphyn---commercial-scale-demonstration"
+    },
+    {
+      "id": "hys2-stream-2-shylo-solid-hydrogen-at-low-pressures",
+      "title": "SHyLO: Solid Hydrogen at Low pressures",
+      "organisation": "H2GO Power Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 2",
+      "amount": 4347217,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-2-summaries-of-successful-projects#shylo-solid-hydrogen-at-low-pressures"
+    },
+    {
+      "id": "hys2-stream-2-tyseley-ammonia-to-green-hydrogen",
+      "title": "Tyseley Ammonia to Green Hydrogen",
+      "organisation": "Gemserv Ltd",
+      "programme": "Low Carbon Hydrogen Supply 2 — Stream 2",
+      "amount": 6690711,
+      "url": "https://www.gov.uk/government/publications/low-carbon-hydrogen-supply-2-competition-successful-projects/low-carbon-hydrogen-supply-2-competition-stream-2-summaries-of-successful-projects#tyseley-ammonia-to-green-hydrogen"
+    },
+    {
+      "id": "iha-stream-1-project-name-smart-hydrogen-gas-network-shygan-concept",
+      "title": "Smart Hydrogen-Gas Network (SHyGaN) Concept",
+      "organisation": "H2GO Power Ltd",
+      "programme": "Industrial Hydrogen Accelerator — Stream 1",
+      "amount": 3118627.48,
+      "url": "https://www.gov.uk/government/publications/industrial-hydrogen-accelerator-programme-successful-projects/industrial-hydrogen-accelerator-programme-stream-1-successful-projects#project-name-smart-hydrogen-gas-network-shygan-concept"
+    },
+    {
+      "id": "iha-stream-2a-eon-uk-chp-ltd",
+      "title": "HYDESS Project (Hydrogen for the Decarbonisation of Sheffield Steel)",
+      "organisation": "E.ON UK CHP Ltd",
+      "programme": "Industrial Hydrogen Accelerator — Stream 2A",
+      "amount": 399952.44,
+      "url": "https://www.gov.uk/government/publications/industrial-hydrogen-accelerator-programme-successful-projects/industrial-hydrogen-accelerator-programme-stream-2a-successful-projects--2#eon-uk-chp-ltd"
+    },
+    {
+      "id": "iha-stream-2a-edf-energy-rd-uk-centre-ltd",
+      "title": "Bay Hydrogen Hub – Hydrogen4Hanson",
+      "organisation": "EDF Energy R&D UK Centre Ltd",
+      "programme": "Industrial Hydrogen Accelerator — Stream 2A",
+      "amount": 399376.85,
+      "url": "https://www.gov.uk/government/publications/industrial-hydrogen-accelerator-programme-successful-projects/industrial-hydrogen-accelerator-programme-stream-2a-successful-projects--2#edf-energy-rd-uk-centre-ltd"
+    },
+    {
+      "id": "iha-stream-2a-costain-limited",
+      "title": "H2Juice",
+      "organisation": "Costain Limited",
+      "programme": "Industrial Hydrogen Accelerator — Stream 2A",
+      "amount": 372931.19,
+      "url": "https://www.gov.uk/government/publications/industrial-hydrogen-accelerator-programme-successful-projects/industrial-hydrogen-accelerator-programme-stream-2a-successful-projects--2#costain-limited"
+    },
+    {
+      "id": "iha-stream-2a-ash-waste-services-ltd",
+      "title": "Small-scale hydrogen production utilising a waste company’s SRF feedstock to power its industrial plant and equipment",
+      "organisation": "ASH Waste Services Ltd",
+      "programme": "Industrial Hydrogen Accelerator — Stream 2A",
+      "amount": 175844.02,
+      "url": "https://www.gov.uk/government/publications/industrial-hydrogen-accelerator-programme-successful-projects/industrial-hydrogen-accelerator-programme-stream-2a-successful-projects--2#ash-waste-services-ltd"
+    },
+    {
+      "id": "iha-stream-2a-undercover-zero-research-and-development-centre-limited",
+      "title": "Zero Emissions Laundry - Z.E.L.",
+      "organisation": "Undercover Zero Research and Development Centre Limited",
+      "programme": "Industrial Hydrogen Accelerator — Stream 2A",
+      "amount": 375287.05,
+      "url": "https://www.gov.uk/government/publications/industrial-hydrogen-accelerator-programme-successful-projects/industrial-hydrogen-accelerator-programme-stream-2a-successful-projects--2#undercover-zero-research-and-development-centre-limited"
+    },
+    {
+      "id": "iha-stream-2a-rockwool-ltd",
+      "title": "Investigating the use of Hydrogen in stone wool insulation manufacturing",
+      "organisation": "ROCKWOOL Ltd",
+      "programme": "Industrial Hydrogen Accelerator — Stream 2A",
+      "amount": 399205.64,
+      "url": "https://www.gov.uk/government/publications/industrial-hydrogen-accelerator-programme-successful-projects/industrial-hydrogen-accelerator-programme-stream-2a-successful-projects--2#rockwool-ltd"
+    },
+    {
+      "id": "iha-stream-2a-nanomox-ltd",
+      "title": "OISH – Hydrogen from steelmaking waste as green fuel for steel production",
+      "organisation": "Nanomox Ltd",
+      "programme": "Industrial Hydrogen Accelerator — Stream 2A",
+      "amount": 173141.59,
+      "url": "https://www.gov.uk/government/publications/industrial-hydrogen-accelerator-programme-successful-projects/industrial-hydrogen-accelerator-programme-stream-2a-successful-projects--2#nanomox-ltd"
+    },
+    {
+      "id": "iha-stream-2a-centre-for-process-innovation-cpi",
+      "title": "End-to-end system for generation and use of green hydrogen for fuel switching in ceramics manufacturing (PRO- GREEN H2)",
+      "organisation": "Centre for Process Innovation (CPI)",
+      "programme": "Industrial Hydrogen Accelerator — Stream 2A",
+      "amount": 369883.94,
+      "url": "https://www.gov.uk/government/publications/industrial-hydrogen-accelerator-programme-successful-projects/industrial-hydrogen-accelerator-programme-stream-2a-successful-projects--2#centre-for-process-innovation-cpi"
+    },
+    {
+      "id": "iha-stream-2a-hiiroc-x-developments-ltd",
+      "title": "Decarbonising JLR automotive paint operations with Thermal Plasma Electrolysis",
+      "organisation": "HiiROC-X Developments LTD",
+      "programme": "Industrial Hydrogen Accelerator — Stream 2A",
+      "amount": 281348.18,
+      "url": "https://www.gov.uk/government/publications/industrial-hydrogen-accelerator-programme-successful-projects/industrial-hydrogen-accelerator-programme-stream-2a-successful-projects--2#hiiroc-x-developments-ltd"
+    },
+    {
+      "id": "iha-stream-2b-bay-hydrogen-hub-hydrogen4hanson",
+      "title": "Bay Hydrogen Hub – Hydrogen4Hanson",
+      "organisation": "EDF Energy Nuclear Generation Ltd",
+      "programme": "Industrial Hydrogen Accelerator — Stream 2B",
+      "amount": 3458163.29,
+      "url": "https://www.gov.uk/government/publications/industrial-hydrogen-accelerator-programme-successful-projects/industrial-hydrogen-accelerator-programme-stream-2b-successful-projects#bay-hydrogen-hub--hydrogen4hanson"
+    },
+    {
+      "id": "iha-stream-2b-hydess-project-hydrogen-for-the-decarbonisation-of-sheffield-steel",
+      "title": "HYDESS project (Hydrogen for the decarbonisation of Sheffield steel)",
+      "organisation": "EON UK CHP LTD",
+      "programme": "Industrial Hydrogen Accelerator — Stream 2B",
+      "amount": 936758.04,
+      "url": "https://www.gov.uk/government/publications/industrial-hydrogen-accelerator-programme-successful-projects/industrial-hydrogen-accelerator-programme-stream-2b-successful-projects#hydess-project-hydrogen-for-the-decarbonisation-of-sheffield-steel"
+    }
+  ]
+}

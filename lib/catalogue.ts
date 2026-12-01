@@ -1,13 +1,15 @@
 import * as gtr from './gtr';
 import {detailAria,parseAriaFilters,searchAria,validAriaId} from './aria';
 import {detailEu,searchEu,validEuId} from './cordis';
+import { detailDirectory, directoryId, parseDirectoryFilters, searchDirectory, type CatalogueAssets } from './directory';
 import type {Filters} from './research';
-import {EU_CATEGORIES} from './research';
+import {EU_CATEGORIES, isDirectorySource} from './research';
 export function parseFilters(p:URLSearchParams):Filters {
   const source=p.get('source')||'epsrc';
   if(source==='epsrc'||source==='ukri')return {...gtr.parseFilters(p, source),programme:'',institution:''};
   if(source==='aria')return parseAriaFilters(p);
-  if(source!=='eu')throw new gtr.RequestError('请选择 UKRI、欧盟 CORDIS 或 ARIA 数据源。');
+  if(isDirectorySource(source))return parseDirectoryFilters(source, p);
+  if(source!=='eu')throw new gtr.RequestError('请选择有效的资助数据源。');
   const current=new Date().getUTCFullYear(),from=Number(p.get('from')||2020),to=Number(p.get('to')||current),page=Number(p.get('page')||1);
   const query=(p.get('q')||'').trim(),category=p.get('category')||'',status=p.get('status')||'',sort=p.get('sort')||'newest',programme=p.get('programme')||'',organisation=p.get('organisation')||'',institution=(p.get('institution')||'').trim();
   if(!Number.isInteger(from)||!Number.isInteger(to)||from<2006||to>current||from>to)throw new gtr.RequestError('请选择有效的起止年份（2006 至今年）。');
@@ -18,15 +20,18 @@ export function parseFilters(p:URLSearchParams):Filters {
   if(institution.length>120 || (institution && !/[\p{L}\p{N}]/u.test(institution)))throw new gtr.RequestError('请输入有效的大学或机构名称（最多 120 个字符）。');
   return {source:'eu',query,category,status,sort,programme,organisation,institution,from,to,page,person:''};
 }
-export const validProjectId=(id:unknown):id is string=>gtr.validId(id)||validEuId(id)||validAriaId(id);
-export function detail(id: string) {
+export const validProjectId=(id:unknown):id is string=>gtr.validId(id)||validEuId(id)||validAriaId(id)||Boolean(directoryId(id));
+export function detail(id: string, assets?: CatalogueAssets) {
+  const directory = directoryId(id);
+  if (directory) return detailDirectory(directory.source, directory.key, assets);
   if (id.startsWith('aria-')) {
     if (!validAriaId(id)) throw new gtr.RequestError('ARIA 项目编号无效。');
     return detailAria(id);
   }
   return validEuId(id) ? detailEu(id) : gtr.detail(id);
 }
-export function search(filters: Filters) {
+export function search(filters: Filters, assets?: CatalogueAssets) {
+  if (isDirectorySource(filters.source)) return searchDirectory(filters.source, filters, assets);
   if (filters.source === 'aria') return searchAria(filters);
   if (filters.source === 'eu') return searchEu(filters);
   return gtr.search(filters);
